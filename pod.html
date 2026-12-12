@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="icone_N_transparente.ico" type="image/x-icon">
+    <title>INCÓGNITA.</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #17131F;
+            margin: 0;
+            padding: 0;
+            color: #D9B7E8;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border: #292131 solid 2px;
+            background-color: #292131;
+            border-radius: 10px;
+        }
+
+        main p {
+            font-family: "Rubik", sans-serif;
+            font-size: 15px;
+        }
+
+        .container {
+            margin: 10px;
+        }
+
+        .titulo {
+            color: #D9B7E8;
+            font-size: 40px;
+            margin: 10px;
+            font-family: "Rubik", sans-serif;
+        }
+
+        .navegacao a {
+            text-decoration: none;
+            font-size: 16px;
+            color: #D9B7E8;
+            margin: 0 10px;
+            font-family: "Rubik", sans-serif;
+
+
+
+        }
+
+        .link {
+            display: inline-block;
+            margin-bottom: 24px;
+            color: #D9B7E8;
+            font-size: 14px;
+            margin: 10px;
+            font-family: "Rubik", sans-serif;
+
+
+        }
+
+
+
+        .navegacao a:hover {
+            color: #FFFFFF;
+            text-decoration: underline;
+
+        }
+
+        .indice {
+            margin: 20px 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .indice h2 {
+            font-size: 18px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            font-family: "Rubik", sans-serif;
+
+        }
+
+        .apertar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .apertar a {
+            color: #D9B7E8;
+            text-decoration: none;
+            padding: 6px 10px;
+            border: 1px solid #292131;
+            border-radius: 6px;
+            font-family: "Rubik", sans-serif;
+
+        }
+
+        .apertar a:hover {
+            background-color: #D9B7E8;
+            color: #17131F;
+        }
+
+        .meio {
+            align-items: center;
+            display: flex;
+            justify-content: center;
+            font-family: "Rubik", sans-serif;
+
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 15px;
+            margin: 10px;
+        }
+
+        .carddestaque {
+            display: grid;
+            margin: 10px;
+            gap: 10px;
+            grid-template-columns: 1fr 1fr;
+            margin-top: 50px;
+
+        }
+
+
+
+        .grid iframe {
+            width: 100%;
+            display: block;
+        }
+
+        .carddestaque iframe {
+            width: 100%;
+            height: 300px;
+        }
+
+        .info-destaque {
+            border: #292131 10px solid;
+            background-color: #292131;
+            border-radius: 10px;
+            font-family: "Rubik", sans-serif;
+
+
+        }
+
+
+        .info-destaque h3 {
+            font-size: 24px;
+            color: #FFFFFF;
+        }
+
+        .grid iframe {
+            width: 100%;
+            height: 220px;
+            display: block;
+        }
+
+        .info-destaque p {
+            font-size: 16px;
+            color: #D9B7E8;
+
+        }
+
+
+        .tag-destaque {
+            background-color: #D9B7E8;
+            color: #17131F;
+            font-size: 12px;
+            font-weight: 700;
+            border-radius: 6px;
+            padding: 5px;
+        }
+
+        @media(max-width:1032px) {
+            .carddestaque {
+                display: grid;
+                grid-template-columns: 1fr;
+
+            }
+
+            .grid {
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr;
+
+
+            }
+
+
+
+
+
+        }
+
+        @media (max-width: 750px) {
+            .carddestaque {
+                grid-template-columns: 1fr;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            header {
+                flex-direction: column;
+            }
+        }
+    </style>
+
+</head>
+
+
+<body>
+    <header id="inicio" class="container">
+        <h1 class="titulo">INCÓGNITA.</h1>
+
+        <nav class="navegacao">
+            <a href="index.html"> Voltar para o início</a>
+        </nav>
+
+
+    </header>
+
+    <nav class="indice">
+        <h2>índice por nome</h2>
+
+        <div class="apertar">
+            <a href="a.html">A</a>
+            <a href="b.html">B</a>
+            <a href="c.html">C</a>
+            <a href="d.html">D</a>
+            <a href="e.html">E</a>
+            <a href="f.html">F</a>
+            <a href="g.html">G</a>
+            <a href="h.html">H</a>
+            <a href="i.html">I</a>
+            <a href="j.html">J</a>
+            <a href="k.html">K</a>
+            <a href="l.html">L</a>
+            <a href="m.html">M</a>
+            <a href="n.html">N</a>
+            <a href="o.html">O</a>
+            <a href="p.html">P</a>
+            <a href="q.html">Q</a>
+            <a href="r.html">R</a>
+            <a href="s.html">S</a>
+            <a href="t.html">T</a>
+            <a href="u.html">U</a>
+            <a href="v.html">V</a>
+            <a href="w.html">W</a>
+            <a href="x.html">X</a>
+            <a href="y.html">Y</a>
+            <a href="z.html">Z</a>
+        </div>
+    </nav>
+
+    <h2 class="meio">Podcasts</h2>
+
+    <h3 class="meio">Episódio em destaque</h3>
+
+    <section class="carddestaque">
+        <iframe
+            src="https://open.spotify.com/embed/episode/1M0FU0uOTLkVhev74c9I5F/video?utm_source=generator&si=a926019b4df247b8"
+            width="100%" height="351" frameBorder="0" allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+        <div class="info-destaque">
+            <span class="tag-destaque"> EPISÓDIO EM DESTAQUE • MODUS OPERANDI</span>
+            <h3>#358 - Família Hart</h3>
+            <p>
+                A família Hart parecia um exemplo de amor e carinho para quem via de fora: duas mães lésbicas que tinham
+                adotado seis crianças vindas de contextos econômicos complicados e construíam uma família feliz. Mas
+                ninguém
+                fazia ideia do que realmente acontecia dentro daquela casa.
+            </p>
+        </div>
+    </section>
+
+    <main class="grid">
+
+
+        <iframe data-testid="embed-iframe" style="border-radius:12px"
+            src="https://open.spotify.com/embed/episode/2Jaej7sROXtxNjCFJIQx7v/video?utm_source=generator&si=839c2fe99ddb4f20"
+            width="624" height="351" frameBorder="0" allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <iframe data-testid="embed-iframe" style="border-radius:12px"
+            src="https://open.spotify.com/embed/episode/1kSRRllLAroixOiGbMIPrK/video?utm_source=generator&si=03ce2c09a86d4b06"
+            width="624" height="351" frameBorder="0" allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <iframe data-testid="embed-iframe" style="border-radius:12px"
+            src="https://open.spotify.com/embed/episode/3W33x8YqU4S07lhNx0Ju7M/video?utm_source=generator&si=75a05649b2df47a4"
+            width="624" height="351" frameBorder="0" allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <iframe data-testid="embed-iframe" style="border-radius:12px"
+            src="https://open.spotify.com/embed/episode/13oyZzr9qbjFsmDJ2srX0u/video?utm_source=generator&si=4ad66a3b445d4e33"
+            width="624" height="351" frameBorder="0" allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <iframe data-testid="embed-iframe" style="border-radius:12px"
+            src="https://open.spotify.com/embed/episode/2oTcorTiYpisqO1Nh1S8eD/video?utm_source=generator&si=29ee09958ae14aa3"
+            width="624" height="351" frameBorder="0" allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <iframe data-testid="embed-iframe" style="border-radius:12px"
+            src="https://open.spotify.com/embed/episode/3E1LX9xKIIwa4oIHGiwar1/video?utm_source=generator&si=8d2550fe6d0645ea"
+            width="624" height="351" frameBorder="0" allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+
+    </main>
+</body>
+
+</html>

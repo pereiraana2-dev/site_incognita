@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="icone_N_transparente.ico" type="image/x-icon">
+    <title>INCÓGNITA.</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #17131F;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            font-family: "Rubik", sans-serif;
+        }
+
+        .titulo {
+            font-family: "Rubik", sans-serif;
+            color: #D9B7E8;
+            font-size: 60px;
+            margin: 10px;
+
+
+        }
+
+        .container {
+            margin: 10px;
+        }
+
+        .b {
+            font-size: 20px;
+            color: #292131;
+            background-color: #D9B7E8;
+            border: #D9B7E8 2px solid;
+            border-radius: 5px;
+            padding: 10px;
+        }
+
+        .primeiro ul {
+            padding-left: 10px;
+        }
+
+
+        .le {
+            margin: 10px;
+        }
+
+
+        .primeiro li {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+            border-bottom: 1px solid #17131F
+        }
+
+        .voltar {
+            font-size: 15px;
+            align-items: start;
+            margin: 10px;
+
+        }
+
+
+
+        a:hover {
+            cursor: pointer;
+            color: white;
+        }
+
+
+
+        .apertar a:hover {
+            background-color: #D9B7E8;
+            color: #17131F;
+        }
+
+
+        .apertar a {
+            color: #D9B7E8;
+            text-decoration: none;
+            padding: 10px;
+            border: 1px solid #292131;
+            border-radius: 6px;
+            font-family: "Rubik", sans-serif;
+
+        }
+
+        .apertar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        header a {
+            text-decoration: none;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+        }
+
+
+
+
+        .indice {
+            align-items: center;
+            margin: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+        }
+
+        .primeiro {
+            background-color: #292131;
+            border-radius: 20px;
+            padding: 30px;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+            gap: 30px;
+            margin: 10px;
+            margin-top: 25px;
+            font-size: large;
+
+
+        }
+
+        .apertar a.active {
+            background-color: #D9B7E8;
+            color: #17131F;
+            border: 1px solid #D9B7E8;
+        }
+
+        .segundo {
+            background-color: #292131;
+            border-radius: 20px;
+            padding: 30px;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+            margin: 10px;
+            margin-top: 25px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+
+
+
+        .nome-caso {
+            text-align: center;
+            color: #D9B7E8;
+            margin: 20px;
+            font-size: 18px;
+        }
+
+
+
+        .primeiro a {
+            color: #D9B7E8;
+        }
+
+        li {
+            margin-top: 10px
+        }
+
+
+
+        @media (max-width: 1032px) {
+
+            body {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                display: grid;
+                grid-template-columns: 1fr;
+            }
+
+            .indice {
+                margin: 20px;
+            }
+
+            .primeiro,
+            .segundo {
+                margin: 20px;
+            }
+
+            iframe {
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 750px) {
+
+            .titulo {
+                font-size: 40px;
+                text-align: center;
+            }
+
+            .primeiro {
+                padding: 20px;
+            }
+
+            .b {
+                font-size: 18px;
+            }
+
+            .indice {
+                margin: 10px;
+            }
+
+            .apertar {
+                gap: 6px;
+            }
+
+            .apertar a {
+                padding: 8px;
+            }
+
+            .segundo {
+                padding: 15px;
+                margin: 10px;
+            }
+
+
+
+            .primeiro li {
+                gap: 10px;
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+    </style>
+
+</head>
+
+
+<body>
+
+    <header id="inicio" class="container">
+        <nav class="voltar">
+            <a href="index.html">Voltar para a página inicial
+
+            </a>
+        </nav>
+        <nav class="voltar">
+            <a href="pod.html">Podcasts</a>
+        </nav>
+        <h1 class="titulo">INCÓGNITA.</h1>
+
+
+
+
+
+    </header>
+
+    <nav class="indice">
+        <h2>índice por nome</h2>
+
+        <div class="apertar">
+            <a href="a.html">A</a>
+            <a href="b.html">B</a>
+            <a href="c.html">C</a>
+            <a href="d.html">D</a>
+            <a class="active" href="e.html">E</a>
+            <a href="f.html">F</a>
+            <a href="g.html">G</a>
+            <a href="h.html">H</a>
+            <a href="i.html">I</a>
+            <a href="j.html">J</a>
+            <a href="k.html">K</a>
+            <a href="l.html">L</a>
+            <a href="m.html">M</a>
+            <a href="n.html">N</a>
+            <a href="o.html">O</a>
+            <a href="p.html">P</a>
+            <a href="q.html">Q</a>
+            <a href="r.html">R</a>
+            <a href="s.html">S</a>
+            <a href="t.html">T</a>
+            <a href="u.html">U</a>
+            <a href="v.html">V</a>
+            <a href="w.html">W</a>
+            <a href="x.html">X</a>
+            <a href="y.html">Y</a>
+            <a href="z.html">Z</a>
+        </div>
+
+    </nav>
+
+    <main class="primeiro">
+        <div class="letra">
+            <h2 class="b">Casos com a letra "E"</h2>
+            <p class="le"> Arquivos criminais registrados iniciados com a letra E</p>
+        </div>
+
+
+        <ul>
+            <li>Caso Edmund Kemper <a href="https://www.aetv.com/articles/ed-kemper" target="_blank">Leia mais</a></li>
+
+            <li>Caso East Area Rapist (Golden State Killer) <a
+                    href="https://www.fbi.gov/news/stories/help-us-catch-the-east-area-rapist" target="_blank">Leia
+                    mais</a></li>
+
+            <li>Caso Eric Edgar Cooke <a href="https://adb.anu.edu.au/biography/cooke-eric-edgar-9817"
+                    target="_blank">Leia mais</a></li>
+
+            <li>Caso Edward Leonski (O Estrangulador Brownout) <a
+                    href="https://prov.vic.gov.au/about-us/our-blog/afraid-darkness" target="_blank">Leia mais</a></li>
+
+            <li>Caso Elmer Wayne Henley (Assassinatos de Houston) <a
+                    href="https://pt.wikipedia.org/wiki/Elmer_Wayne_Henley" target="_blank">Leia mais</a></li>
+
+            <li>Assassinatos da Família Ewell <a
+                    href="https://www.latimes.com/archives/la-xpm-1998-may-13-mn-49271-story.html" target="_blank">Leia
+                    mais</a></li>
+
+            <li>Caso Eddie Seda (Zodiac de Nova York) <a
+                    href="https://www.latimes.com/archives/la-xpm-1998-jun-25-mn-63530-story.html" target="_blank">Leia
+                    mais</a></li>
+
+
+
+            <li>Caso Walter Ellis (Estrangulador do Lado Norte) <a
+                    href="https://innocenceproject.org/news/suspect-arrested-in-milwaukee-killings/"
+                    target="_blank">Leia mais</a></li>
+
+            <li>Caso Glennon Engleman (O Dentista Assassino) <a
+                    href="https://www.upi.com/Archives/1984/09/01/WEEKEND-SHOWCASENEWLNMurdering-dentist-called-Dr-Engleman-and-Mr-Hyde/5727462859200/"
+                    target="_blank">Leia mais</a></li>
+
+            <li>Assassinato de Johnston Lynch (Caso E.N. Rowell) <a
+                    href="https://civics.supremecourthistory.org/article/tennessee-v-ed-johnson/" target="_blank">Leia
+                    mais</a></li>
+
+            <li>Caso Earle Nelson (O Estrangulador Gorila) <a href="https://pt.wikipedia.org/wiki/Earle_Nelson"
+                    target="_blank">Leia mais</a>
+            </li>
+
+            <li>Massacre de Isla Vista (Elliot Rodger) <a
+                    href="https://www.cbsnews.com/news/timeline-of-murder-spree-in-isla-vista/" target="_blank">Leia
+                    mais</a></li>
+
+
+
+            <li>Assassinatos dos Irmãos Espinosa <a href="https://en.wikipedia.org/wiki/Felipe_Espinosa"
+                    target="_blank">Leia
+                    mais</a></li>
+
+            <li>Massacre de Erfurt <a
+                    href="https://www.washingtonpost.com/archive/politics/2002/04/28/violence-of-school-massacre-mystifies-germany/3358f0bd-7861-4ccd-a9f9-74567ee0b667/"
+                    target="_blank">Leia mais</a></li>
+        </ul>
+
+
+
+
+
+
+
+    </main>
+
+    <section class="segundo">
+
+        <h3>Episódios recomendados</h3>
+
+        <h4 class="nome-caso">Edmund Kemper</h4>
+
+        <iframe data-testid="embed-iframe" style="border-radius:12px"
+            src="https://open.spotify.com/embed/episode/3va3nxSsQJ1PRHibfo6MYf/video?utm_source=generator&si=2e2ee0ecbdd94161"
+            width="624" height="351" frameBorder="0" allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+        <h4 class="nome-caso"> Eric Edgar Cooke</h4>
+        <iframe data-testid="embed-iframe" style="border-radius:12px"
+            src="https://open.spotify.com/embed/episode/63SbbiZLB0k3lgB3W7EZCw/video?utm_source=generator&si=27f131c07bf54743"
+            width="624" height="351" frameBorder="0" allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+    </section>
+
+
+
+</body>
+
+</html>

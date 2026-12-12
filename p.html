@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="icone_N_transparente.ico" type="image/x-icon">
+    <title>INCÓGNITA.</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #17131F;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            font-family: "Rubik", sans-serif;
+        }
+
+        .titulo {
+            font-family: "Rubik", sans-serif;
+            color: #D9B7E8;
+            font-size: 60px;
+            margin: 10px;
+
+
+        }
+
+        .container {
+            margin: 10px;
+        }
+
+        .b {
+            font-size: 20px;
+            color: #292131;
+            background-color: #D9B7E8;
+            border: #D9B7E8 2px solid;
+            border-radius: 5px;
+            padding: 10px;
+        }
+
+        .primeiro ul {
+            padding-left: 10px;
+        }
+
+
+        .le {
+            margin: 10px;
+        }
+
+
+        .primeiro li {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+            border-bottom: 1px solid #17131F
+        }
+
+        .voltar {
+            font-size: 15px;
+            align-items: start;
+            margin: 10px;
+
+        }
+
+
+
+        a:hover {
+            cursor: pointer;
+            color: white;
+        }
+
+
+
+        .apertar a:hover {
+            background-color: #D9B7E8;
+            color: #17131F;
+        }
+
+
+        .apertar a {
+            color: #D9B7E8;
+            text-decoration: none;
+            padding: 10px;
+            border: 1px solid #292131;
+            border-radius: 6px;
+            font-family: "Rubik", sans-serif;
+
+        }
+
+        .apertar a.active {
+            background-color: #D9B7E8;
+            color: #17131F;
+            border: 1px solid #D9B7E8;
+        }
+
+        .apertar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        header a {
+            text-decoration: none;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+        }
+
+
+
+
+        .indice {
+            align-items: center;
+            margin: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+        }
+
+        .primeiro {
+            background-color: #292131;
+            border-radius: 20px;
+            padding: 30px;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+            gap: 30px;
+            margin: 10px;
+            margin-top: 25px;
+            font-size: large;
+
+
+        }
+
+        .segundo {
+            background-color: #292131;
+            border-radius: 20px;
+            padding: 30px;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+            margin: 10px;
+            margin-top: 25px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+
+
+
+        .nome-caso {
+            text-align: center;
+            color: #D9B7E8;
+            margin: 20px;
+            font-size: 18px;
+        }
+
+
+
+        .primeiro a {
+            color: #D9B7E8;
+        }
+
+        li {
+            margin-top: 10px
+        }
+
+
+        @media (max-width: 1032px) {
+
+            body {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                display: grid;
+                grid-template-columns: 1fr;
+            }
+
+            .indice {
+                margin: 20px;
+            }
+
+            .primeiro,
+            .segundo {
+                margin: 20px;
+            }
+
+            iframe {
+                max-width: 100%;
+            }
+        }
+
+              @media (max-width: 750px) {
+
+            .titulo {
+                font-size: 40px;
+                text-align: center;
+            }
+
+            .primeiro {
+                padding: 20px;
+            }
+
+            .b {
+                font-size: 18px;
+            }
+
+            .indice {
+                margin: 10px;
+            }
+
+            .apertar {
+                gap: 6px;
+            }
+
+            .apertar a {
+                padding: 8px;
+            }
+
+            .segundo {
+                padding: 15px;
+                margin: 10px;
+            }
+
+         
+
+            .primeiro li {
+                gap: 10px;
+                display:grid;
+                grid-template-columns:1fr 1fr;
+            }
+        }
+    </style>
+
+</head>
+
+
+<body>
+
+    <header id="inicio" class="container">
+        <nav class="voltar">
+            <a href="index.html">Voltar para a página inicial
+
+            </a>
+        </nav>
+        <nav class="voltar">
+            <a href="pod.html">Podcasts</a>
+        </nav>
+        <h1 class="titulo">INCÓGNITA.</h1>
+
+
+
+
+
+    </header>
+
+    <nav class="indice">
+        <h2>índice por nome</h2>
+
+        <div class="apertar">
+            <a href="a.html">A</a>
+            <a href="b.html">B</a>
+            <a href="c.html">C</a>
+            <a href="d.html">D</a>
+            <a href="e.html">E</a>
+            <a href="f.html">F</a>
+            <a href="g.html">G</a>
+            <a href="h.html">H</a>
+            <a href="i.html">I</a>
+            <a href="j.html">J</a>
+            <a href="k.html">K</a>
+            <a href="l.html">L</a>
+            <a href="m.html">M</a>
+            <a href="n.html">N</a>
+            <a href="o.html">O</a>
+            <a class="active" href="p.html">P</a>
+            <a href="q.html">Q</a>
+            <a href="r.html">R</a>
+            <a href="s.html">S</a>
+            <a href="t.html">T</a>
+            <a href="u.html">U</a>
+            <a href="v.html">V</a>
+            <a href="w.html">W</a>
+            <a href="x.html">X</a>
+            <a href="y.html">Y</a>
+            <a href="z.html">Z</a>
+        </div>
+
+    </nav>
+
+    <main class="primeiro">
+        <div class="letra">
+            <h2 class="b">Casos com a letra "P"</h2>
+            <p class="le">Arquivos criminais registrados iniciados com a letra P</p>
+
+        </div>
+
+
+
+
+
+
+
+        <ul>
+            <li>  Pedro Rodrigues Filho <a href="https://pt.wikipedia.org/wiki/Pedro_Rodrigues_Filho"
+                    target="_blank">Leia mais</a></li>
+
+            <li>  Paul Bernardo <a href="https://en.wikipedia.org/wiki/Paul_Bernardo" target="_blank">Leia
+                    mais</a></li>
+
+            <li>  Peter Kürten <a href="https://en.wikipedia.org/wiki/Peter_K%C3%BCrten" target="_blank">Leia
+                    mais</a></li>
+
+            <li>  Patrick Mackay <a href="https://en.wikipedia.org/wiki/Patrick_Mackay" target="_blank">Leia
+                    mais</a></li>
+
+            <li>  Peter Sutcliffe <a href="https://en.wikipedia.org/wiki/Peter_Sutcliffe" target="_blank">Leia
+                    mais</a></li>
+
+            <li>  Paul John Knowles <a href="https://en.wikipedia.org/wiki/Paul_John_Knowles" target="_blank">Leia
+                    mais</a></li>
+
+            <li>  Philip Markoff <a href="https://en.wikipedia.org/wiki/Philip_Markoff" target="_blank">Leia
+                    mais</a></li>
+
+            <li>  Pamela Smart <a href="https://en.wikipedia.org/wiki/Pamela_Smart" target="_blank">Leia mais</a>
+            </li>
+
+            <li>  Paula Cooper <a href="https://en.wikipedia.org/wiki/Murder_of_Ruth_Pelke" target="_blank">Leia
+                    mais</a>
+            </li>
+
+            <li>    Philip Chism <a href="https://en.wikipedia.org/wiki/Philip_Chism" target="_blank">Leia mais</a>
+            </li>
+
+            <li>  Peter Manuel <a href="https://en.wikipedia.org/wiki/Peter_Manuel" target="_blank">Leia mais</a>
+            </li>
+
+            <li>  Paul Durousseau <a href="https://en.wikipedia.org/wiki/Paul_Durousseau" target="_blank">Leia
+                    mais</a></li>
+
+            <li>  Pierre Chanal <a href="https://en.wikipedia.org/wiki/Pierre_Chanal" target="_blank">Leia
+                    mais</a></li>
+
+            <li> Paul Bernardo e Karla Homolka <a href="https://en.wikipedia.org/wiki/Paul_Bernardo"
+                    target="_blank">Leia mais</a></li>
+
+            <li> Peter Falconio <a href="https://en.wikipedia.org/wiki/Murder_of_Peter_Falconio"
+                    target="_blank">Leia mais</a></li>
+
+            <li> Patricia Stallings <a href="https://en.wikipedia.org/wiki/Patricia_Stallings"
+                    target="_blank">Leia mais</a></li>
+
+            <li> Philip Carl Jablonski <a href="https://en.wikipedia.org/wiki/Philip_Carl_Jablonski"
+                    target="_blank">Leia mais</a></li>
+
+            <li> Peter Avsenew <a href="https://en.wikipedia.org/wiki/Peter_Avsenew" target="_blank">Leia
+                    mais</a></li>
+
+            <li> Pauline Parker e Juliet Hulme <a
+                    href="https://en.wikipedia.org/wiki/Parker%E2%80%93Hulme_murder_case" target="_blank">Leia mais</a>
+            </li>
+
+
+
+
+
+
+
+    </main>
+
+    <section class="segundo">
+
+        <h3>Episódios recomendados</h3>
+
+        <h4 class="nome-caso">Pedrinho Matador</h4>
+        <iframe data-testid="embed-iframe" style="border-radius:12px"
+            src="https://open.spotify.com/embed/episode/1FFlrODi0eS0z29yiFVjFe/video?utm_source=generator&si=9edd271693e44821"
+            width="624" height="351" frameBorder="0" allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <h4 class="nome-caso"> Paul Bernardo</h4>
+        <iframe data-testid="embed-iframe" style="border-radius:12px"
+            src="https://open.spotify.com/embed/episode/0BMG7bPQKuHf9ISAULISQo?utm_source=generator&theme=0&si=26e88e5fa59948f6"
+            width="100%" height="352" frameBorder="0" allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+    </section>
+
+
+
+</body>
+
+</html>

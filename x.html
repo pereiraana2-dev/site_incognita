@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="icone_N_transparente.ico" type="image/x-icon">
+    <title>INCÓGNITA.</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #17131F;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            font-family: "Rubik", sans-serif;
+        }
+
+        .titulo {
+            font-family: "Rubik", sans-serif;
+            color: #D9B7E8;
+            font-size: 60px;
+            margin: 10px;
+
+
+        }
+
+        .container {
+            margin: 10px;
+        }
+
+        .b {
+            font-size: 20px;
+            color: #292131;
+            background-color: #D9B7E8;
+            border: #D9B7E8 2px solid;
+            border-radius: 5px;
+            padding: 10px;
+        }
+
+        .primeiro ul {
+            padding-left: 10px;
+        }
+
+
+        .le {
+            margin: 10px;
+        }
+
+
+        .primeiro li {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+            border-bottom: 1px solid #17131F
+        }
+
+        .voltar {
+            font-size: 15px;
+            align-items: start;
+            margin: 10px;
+
+        }
+
+
+
+        a:hover {
+            cursor: pointer;
+            color: white;
+        }
+
+
+
+        .apertar a:hover {
+            background-color: #D9B7E8;
+            color: #17131F;
+        }
+
+
+        .apertar a {
+            color: #D9B7E8;
+            text-decoration: none;
+            padding: 10px;
+            border: 1px solid #292131;
+            border-radius: 6px;
+            font-family: "Rubik", sans-serif;
+
+        }
+
+        .apertar a.active {
+            background-color: #D9B7E8;
+            color: #17131F;
+            border: 1px solid #D9B7E8;
+        }
+
+        .apertar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        header a {
+            text-decoration: none;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+        }
+
+
+
+
+        .indice {
+            align-items: center;
+            margin: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+        }
+
+        .primeiro {
+            background-color: #292131;
+            border-radius: 20px;
+            padding: 30px;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+            gap: 30px;
+            margin: 10px;
+            margin-top: 25px;
+            font-size: large;
+
+
+        }
+
+        .segundo {
+            background-color: #292131;
+            border-radius: 20px;
+            padding: 30px;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+            margin: 10px;
+            margin-top: 25px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+
+
+
+        .nome-caso {
+            text-align: center;
+            color: #D9B7E8;
+            margin: 20px;
+            font-size: 18px;
+        }
+
+
+
+        .primeiro a {
+            color: #D9B7E8;
+        }
+
+        li {
+            margin-top: 10px
+        }
+
+
+
+        @media (max-width: 1032px) {
+
+            body {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                display: grid;
+                grid-template-columns: 1fr;
+            }
+
+            .indice {
+                margin: 20px;
+            }
+
+            .primeiro,
+            .segundo {
+                margin: 20px;
+            }
+
+            iframe {
+                max-width: 100%;
+            }
+        }
+
+             @media (max-width: 750px) {
+
+            .titulo {
+                font-size: 40px;
+                text-align: center;
+            }
+
+            .primeiro {
+                padding: 20px;
+            }
+
+            .b {
+                font-size: 18px;
+            }
+
+            .indice {
+                margin: 10px;
+            }
+
+            .apertar {
+                gap: 6px;
+            }
+
+            .apertar a {
+                padding: 8px;
+            }
+
+            .segundo {
+                padding: 15px;
+                margin: 10px;
+            }
+
+         
+
+            .primeiro li {
+                gap: 10px;
+                display:grid;
+                grid-template-columns:1fr 1fr;
+            }
+        }
+    </style>
+
+</head>
+
+
+<body>
+
+    <header id="inicio" class="container">
+        <nav class="voltar">
+            <a href="index.html">Voltar para a página inicial
+
+            </a>
+        </nav>
+        <nav class="voltar">
+            <a href="pod.html">Podcasts</a>
+        </nav>
+        <h1 class="titulo">INCÓGNITA.</h1>
+
+
+
+
+
+    </header>
+
+    <nav class="indice">
+        <h2>índice por nome</h2>
+
+        <div class="apertar">
+            <a href="a.html">A</a>
+            <a href="b.html">B</a>
+            <a href="c.html">C</a>
+            <a href="d.html">D</a>
+            <a href="e.html">E</a>
+            <a href="f.html">F</a>
+            <a href="g.html">G</a>
+            <a href="h.html">H</a>
+            <a href="i.html">I</a>
+            <a href="j.html">J</a>
+            <a href="k.html">K</a>
+            <a href="l.html">L</a>
+            <a href="m.html">M</a>
+            <a href="n.html">N</a>
+            <a href="o.html">O</a>
+            <a href="p.html">P</a>
+            <a href="q.html">Q</a>
+            <a href="r.html">R</a>
+            <a href="s.html">S</a>
+            <a href="t.html">T</a>
+            <a href="u.html">U</a>
+            <a href="v.html">V</a>
+            <a href="w.html">W</a>
+            <a class="active" href="x.html">X</a>
+            <a href="y.html">Y</a>
+            <a href="z.html">Z</a>
+        </div>
+
+    </nav>
+
+    <main class="primeiro">
+        <div class="letra">
+            <h2 class="b">Casos com a letra "X"</h2>
+            <p class="le">Arquivos criminais registrados iniciados com a letra X</p>
+
+        </div>
+
+
+        <ul>
+            <li>Huan Yun Xiang <a href="https://en.wikipedia.org/wiki/Monash_University_shooting" target=" _blank">Leia
+                    mais</a></li>
+            <li>Jin Xiangwu <a href="https://murderpedia.org/male.X/x/xiangwu-jin.htm" target="_blank">Leia mais</a>
+            </li>
+            <li>Qiu Xinghua <a href="hhttps://murderpedia.org/male.X/x/xinghua-qiu.htm" target="_blank">Leia mais</a>
+            </li>
+            <li>Yang Xinhai <a href="https://murderpedia.org/male.X/x/xinhai-yang.htm" target="_blank">Leia mais</a>
+            </li>
+            <li>Kao Xiong <a href="https://murderpedia.org/male.X/x/xiong-kao.htm" target="_blank">Leia mais</a></li>
+            <li>Elias Xitavhudzi <a href="https://murderpedia.org/male.X/x/xitavhudzi-elias.htm" target="_blank">Leia
+                    mais</a></li>
+            <li>Wang Xiwen <a href="https://murderpedia.org/male.X/x/xiwen-wang.htm" target="_blank">Leia mais</a></li>
+            <li>Jian Xueliang <a href="https://murderpedia.org/male.X/x/xueliang-jian.htm" target="_blank">Leia mais</a>
+            </li>
+        </ul>
+
+    </main>
+
+    <section class="segundo">
+
+        <h3>Episódio recomendado</h3>
+
+        <h4 class="nome-caso">Yang Xinhai
+        </h4>
+
+        <iframe data-testid="embed-iframe" style="border-radius:12px"
+            src="https://open.spotify.com/embed/episode/0yRd5l7IdrSbtU1tY1eX82?utm_source=generator&theme=0&si=979225b02bbc45c0"
+            width="100%" height="352" frameBorder="0" allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+
+    </section>
+
+
+
+</body>
+
+</html>

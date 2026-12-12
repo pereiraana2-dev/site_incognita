@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="icone_N_transparente.ico" type="image/x-icon">
+    <title>INCÓGNITA.</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #17131F;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            font-family: "Rubik", sans-serif;
+        }
+
+        .titulo {
+            font-family: "Rubik", sans-serif;
+            color: #D9B7E8;
+            font-size: 60px;
+            margin: 10px;
+
+
+        }
+
+        .container {
+            margin: 10px;
+        }
+
+        .b {
+            font-size: 20px;
+            color: #292131;
+            background-color: #D9B7E8;
+            border: #D9B7E8 2px solid;
+            border-radius: 5px;
+            padding: 10px;
+        }
+
+        .primeiro ul {
+            padding-left: 10px;
+        }
+
+
+        .le {
+            margin: 10px;
+        }
+
+
+        .primeiro li {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+            border-bottom: 1px solid #17131F
+        }
+
+        .voltar {
+            font-size: 15px;
+            align-items: start;
+            margin: 10px;
+
+        }
+
+
+
+        a:hover {
+            cursor: pointer;
+            color: white;
+        }
+
+
+
+        .apertar a:hover {
+            background-color: #D9B7E8;
+            color: #17131F;
+        }
+
+
+        .apertar a {
+            color: #D9B7E8;
+            text-decoration: none;
+            padding: 10px;
+            border: 1px solid #292131;
+            border-radius: 6px;
+            font-family: "Rubik", sans-serif;
+
+        }
+
+        .apertar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        header a {
+            text-decoration: none;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+        }
+
+        .apertar a.active {
+            background-color: #D9B7E8;
+            color: #17131F;
+            border: 1px solid #D9B7E8;
+        }
+
+
+
+
+        .indice {
+            align-items: center;
+            margin: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+        }
+
+        .primeiro {
+            background-color: #292131;
+            border-radius: 20px;
+            padding: 30px;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+            gap: 30px;
+            margin: 10px;
+            margin-top: 25px;
+            font-size: large;
+
+
+        }
+
+        .segundo {
+            background-color: #292131;
+            border-radius: 20px;
+            padding: 30px;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+            margin: 10px;
+            margin-top: 25px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+
+
+
+        .nome-caso {
+            text-align: center;
+            color: #D9B7E8;
+            margin: 20px;
+            font-size: 18px;
+        }
+
+
+
+        .primeiro a {
+            color: #D9B7E8;
+        }
+
+        li {
+            margin-top: 10px
+        }
+
+
+
+        @media (max-width: 1032px) {
+
+            body {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                display: grid;
+                grid-template-columns: 1fr;
+            }
+
+            .indice {
+                margin: 20px;
+            }
+
+            .primeiro,
+            .segundo {
+                margin: 20px;
+            }
+
+            iframe {
+                max-width: 100%;
+            }
+        }
+
+           @media (max-width: 750px) {
+
+            .titulo {
+                font-size: 40px;
+                text-align: center;
+            }
+
+            .primeiro {
+                padding: 20px;
+            }
+
+            .b {
+                font-size: 18px;
+            }
+
+            .indice {
+                margin: 10px;
+            }
+
+            .apertar {
+                gap: 6px;
+            }
+
+            .apertar a {
+                padding: 8px;
+            }
+
+            .segundo {
+                padding: 15px;
+                margin: 10px;
+            }
+
+         
+
+            .primeiro li {
+                gap: 10px;
+                display:grid;
+                grid-template-columns:1fr 1fr;
+            }
+        }
+    </style>
+
+</head>
+
+
+<body>
+
+    <header id="inicio" class="container">
+        <nav class="voltar">
+            <a href="index.html">Voltar para a página inicial
+
+            </a>
+        </nav>
+        <nav class="voltar">
+            <a href="pod.html">Podcasts</a>
+        </nav>
+        <h1 class="titulo">INCÓGNITA.</h1>
+
+
+
+
+
+    </header>
+
+    <nav class="indice">
+        <h2>índice por nome</h2>
+
+        <div class="apertar">
+            <a href="a.html">A</a>
+            <a href="b.html">B</a>
+            <a href="c.html">C</a>
+            <a href="d.html">D</a>
+            <a href="e.html">E</a>
+            <a href="f.html">F</a>
+            <a href="g.html">G</a>
+            <a href="h.html">H</a>
+            <a href="i.html">I</a>
+            <a href="j.html">J</a>
+            <a href="k.html">K</a>
+            <a href="l.html">L</a>
+            <a href="m.html">M</a>
+            <a href="n.html">N</a>
+            <a href="o.html">O</a>
+            <a href="p.html">P</a>
+            <a href="q.html">Q</a>
+            <a href="r.html">R</a>
+            <a class="active" href="s.html">S</a>
+            <a href="t.html">T</a>
+            <a href="u.html">U</a>
+            <a href="v.html">V</a>
+            <a href="w.html">W</a>
+            <a href="x.html">X</a>
+            <a href="y.html">Y</a>
+            <a href="z.html">Z</a>
+        </div>
+
+    </nav>
+
+    <main class="primeiro">
+        <div class="letra">
+            <h2 class="b">Casos com a letra "S"</h2>
+            <p class="le">Arquivos criminais registrados iniciados com a letra S</p>
+
+        </div>
+
+
+
+
+
+
+
+
+        <ul>
+            <li>Samuel Little <a href="https://en.wikipedia.org/wiki/Samuel_Little" target="_blank">Leia mais</a></li>
+            <li>Sequestro do Ônibus 174 <a href="https://pt.wikipedia.org/wiki/Sequestro_do_%C3%B4nibus_174"
+                    target="_blank">Leia mais</a></li>
+            <li>Sequestro de Silvio Santos <a
+                    href="https://pt.wikipedia.org/wiki/Sequestros_de_Patr%C3%ADcia_Abravanel_e_Silvio_Santos"
+                    target="_blank">Leia mais</a></li>
+            <li>Shanda Sharer <a href="https://en.wikipedia.org/wiki/Murder_of_Shanda_Sharer" target="_blank">Leia
+                    mais</a></li>
+            <li>Skylar Neese <a href="https://en.wikipedia.org/wiki/Murder_of_Skylar_Neese" target="_blank">Leia
+                    mais</a></li>
+            <li>Susan Smith <a href="https://en.wikipedia.org/wiki/Susan_Smith" target="_blank">Leia mais</a></li>
+
+            <li>Sharon Kinne <a href="https://en.wikipedia.org/wiki/Sharon_Kinne" target="_blank">Leia mais</a></li>
+            <li>Sherri Rasmussen <a href="https://en.wikipedia.org/wiki/Murder_of_Sherri_Rasmussen" target="_blank">Leia
+                    mais</a></li>
+            <li>Stephen Port <a href="https://en.wikipedia.org/wiki/Stephen_Port" target="_blank">Leia mais</a></li>
+            <li>Steven Avery <a href="https://en.wikipedia.org/wiki/Steven_Avery" target="_blank">Leia mais</a></li>
+            <li>Sture Bergwall <a href="https://en.wikipedia.org/wiki/Sture_Bergwall" target="_blank">Leia mais</a></li>
+            <li>Shawn Grate <a href="https://en.wikipedia.org/wiki/Shawn_Grate" target="_blank">Leia mais</a></li>
+            <li>Sarah Everard <a href="https://en.wikipedia.org/wiki/Murder_of_Sarah_Everard" target="_blank">Leia
+                    mais</a></li>
+            <li>Sophie Lancaster <a href="https://en.wikipedia.org/wiki/Murder_of_Sophie_Lancaster" target="_blank">Leia
+                    mais</a></li>
+            <li>Selena Quintanilla <a href="https://en.wikipedia.org/wiki/Murder_of_Selena" target="_blank">Leia
+                    mais</a></li>
+            <li>Sophie Toscan du Plantier <a href="https://en.wikipedia.org/wiki/Murder_of_Sophie_Toscan_du_Plantier"
+                    target="_blank">Leia mais</a></li>
+            <li>Sandra Cantu <a href="https://en.wikipedia.org/wiki/Murder_of_Sandra_Cantu" target="_blank">Leia
+                    mais</a></li>
+            <li>Sarah Payne <a href="https://en.wikipedia.org/wiki/Murder_of_Sarah_Payne" target="_blank">Leia mais</a>
+            </li>
+        </ul>
+
+
+    </main>
+
+    <section class="segundo">
+
+        <h3>Episódios recomendados</h3>
+
+        <h4 class="nome-caso">Sequestro do Ônibus 174
+        </h4>
+
+        <iframe data-testid="embed-iframe" style="border-radius:12px"
+            src="https://open.spotify.com/embed/episode/7LMi86mplnsBO2vrh4pWyu/video?utm_source=generator&si=78db1b90c6654863"
+            width="624" height="351" frameBorder="0" allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <h4 class="nome-caso"> Sequestro de Silvio Santos
+        </h4>
+        <iframe data-testid="embed-iframe" style="border-radius:12px"
+            src="https://open.spotify.com/embed/episode/4RkobPHPI7WcF3gPxdRldp?utm_source=generator&theme=0&si=ca66c029c5cd406e"
+            width="100%" height="352" frameBorder="0" allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+    </section>
+
+
+
+</body>
+
+</html>

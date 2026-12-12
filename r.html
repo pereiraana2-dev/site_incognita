@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="icone_N_transparente.ico" type="image/x-icon">
+    <title>INCÓGNITA.</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #17131F;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            font-family: "Rubik", sans-serif;
+        }
+
+        .titulo {
+            font-family: "Rubik", sans-serif;
+            color: #D9B7E8;
+            font-size: 60px;
+            margin: 10px;
+
+
+        }
+
+        .container {
+            margin: 10px;
+        }
+
+        .b {
+            font-size: 20px;
+            color: #292131;
+            background-color: #D9B7E8;
+            border: #D9B7E8 2px solid;
+            border-radius: 5px;
+            padding: 10px;
+        }
+
+        .primeiro ul {
+            padding-left: 10px;
+        }
+
+
+        .le {
+            margin: 10px;
+        }
+
+
+        .primeiro li {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+            border-bottom: 1px solid #17131F
+        }
+
+        .voltar {
+            font-size: 15px;
+            align-items: start;
+            margin: 10px;
+
+        }
+
+
+
+        a:hover {
+            cursor: pointer;
+            color: white;
+        }
+
+
+
+        .apertar a:hover {
+            background-color: #D9B7E8;
+            color: #17131F;
+        }
+
+
+        .apertar a {
+            color: #D9B7E8;
+            text-decoration: none;
+            padding: 10px;
+            border: 1px solid #292131;
+            border-radius: 6px;
+            font-family: "Rubik", sans-serif;
+
+        }
+
+        .apertar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        header a {
+            text-decoration: none;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+        }
+
+        .apertar a.active {
+            background-color: #D9B7E8;
+            color: #17131F;
+            border: 1px solid #D9B7E8;
+        }
+
+
+
+
+        .indice {
+            align-items: center;
+            margin: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+        }
+
+        .primeiro {
+            background-color: #292131;
+            border-radius: 20px;
+            padding: 30px;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+            gap: 30px;
+            margin: 10px;
+            margin-top: 25px;
+            font-size: large;
+
+
+        }
+
+        .segundo {
+            background-color: #292131;
+            border-radius: 20px;
+            padding: 30px;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+            margin: 10px;
+            margin-top: 25px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+
+
+
+        .nome-caso {
+            text-align: center;
+            color: #D9B7E8;
+            margin: 20px;
+            font-size: 18px;
+        }
+
+
+
+        .primeiro a {
+            color: #D9B7E8;
+        }
+
+        li {
+            margin-top: 10px
+        }
+
+
+
+        @media (max-width: 1032px) {
+
+            body {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                display: grid;
+                grid-template-columns: 1fr;
+            }
+
+            .indice {
+                margin: 20px;
+            }
+
+            .primeiro,
+            .segundo {
+                margin: 20px;
+            }
+
+            iframe {
+                max-width: 100%;
+            }
+        }
+
+          @media (max-width: 750px) {
+
+            .titulo {
+                font-size: 40px;
+                text-align: center;
+            }
+
+            .primeiro {
+                padding: 20px;
+            }
+
+            .b {
+                font-size: 18px;
+            }
+
+            .indice {
+                margin: 10px;
+            }
+
+            .apertar {
+                gap: 6px;
+            }
+
+            .apertar a {
+                padding: 8px;
+            }
+
+            .segundo {
+                padding: 15px;
+                margin: 10px;
+            }
+
+         
+
+            .primeiro li {
+                gap: 10px;
+                display:grid;
+                grid-template-columns:1fr 1fr;
+            }
+        }
+    </style>
+
+</head>
+
+
+<body>
+
+    <header id="inicio" class="container">
+        <nav class="voltar">
+            <a href="index.html">Voltar para a página inicial
+
+            </a>
+        </nav>
+        <nav class="voltar">
+            <a href="pod.html">Podcasts</a>
+        </nav>
+        <h1 class="titulo">INCÓGNITA.</h1>
+
+
+
+
+
+    </header>
+
+    <nav class="indice">
+        <h2>índice por nome</h2>
+
+        <div class="apertar">
+            <a href="a.html">A</a>
+            <a href="b.html">B</a>
+            <a href="c.html">C</a>
+            <a href="d.html">D</a>
+            <a href="e.html">E</a>
+            <a href="f.html">F</a>
+            <a href="g.html">G</a>
+            <a href="h.html">H</a>
+            <a href="i.html">I</a>
+            <a href="j.html">J</a>
+            <a href="k.html">K</a>
+            <a href="l.html">L</a>
+            <a href="m.html">M</a>
+            <a href="n.html">N</a>
+            <a href="o.html">O</a>
+            <a href="p.html">P</a>
+            <a href="q.html">Q</a>
+            <a class="active" href="r.html">R</a>
+            <a href="s.html">S</a>
+            <a href="t.html">T</a>
+            <a href="u.html">U</a>
+            <a href="v.html">V</a>
+            <a href="w.html">W</a>
+            <a href="x.html">X</a>
+            <a href="y.html">Y</a>
+            <a href="z.html">Z</a>
+        </div>
+
+    </nav>
+
+    <main class="primeiro">
+        <div class="letra">
+            <h2 class="b">Casos com a letra "R"</h2>
+            <p class="le">Arquivos criminais registrados iniciados com a letra R</p>
+
+        </div>
+
+
+
+
+
+
+
+
+
+        <li> Richard Chase <a href="https://en.wikipedia.org/wiki/Richard_Chase" target="_blank">Leia
+                mais</a></li>
+
+        <li> Richard Speck <a href="https://en.wikipedia.org/wiki/Richard_Speck" target="_blank">Leia
+                mais</a></li>
+
+        <li> Robert Pickton <a href="https://en.wikipedia.org/wiki/Robert_Pickton" target="_blank">Leia
+                mais</a></li>
+
+        <li> Robert Hansen <a href="https://en.wikipedia.org/wiki/Robert_Hansen" target="_blank">Leia
+                mais</a></li>
+
+        <li> Rodney Alcala <a href="https://en.wikipedia.org/wiki/Rodney_Alcala" target="_blank">Leia
+                mais</a></li>
+
+        <li> Russell Williams <a href="https://en.wikipedia.org/wiki/Russell_Williams_(criminal)"
+                target="_blank">Leia mais</a></li>
+
+        <li> Ronald Dominique <a href="https://en.wikipedia.org/wiki/Ronald_Dominique" target="_blank">Leia
+                mais</a></li>
+
+        <li> Robert Berdella <a href="https://en.wikipedia.org/wiki/Robert_Berdella" target="_blank">Leia
+                mais</a></li>
+
+        <li> Raymond Fernandez Se Martha Beck <a
+                href="https://en.wikipedia.org/wiki/Raymond_Fernandez_and_Martha_Beck" target="_blank">Leia mais</a>
+        </li>
+
+        <li> Richard Kuklinski <a href="https://en.wikipedia.org/wiki/Richard_Kuklinski" target="_blank">Leia
+                mais</a></li>
+
+        <li> Robert Durst <a href="https://en.wikipedia.org/wiki/Robert_Durst" target="_blank">Leia mais</a>
+        </li>
+
+        <li> Rosemary West <a href="https://en.wikipedia.org/wiki/Rosemary_West" target="_blank">Leia
+                mais</a></li>
+
+
+        <li> Ronald DeFeo Jr. <a href="https://en.wikipedia.org/wiki/Ronald_DeFeo_Jr." target="_blank">Leia
+                mais</a></li>
+
+        <li> Rebecca Zahau <a href="https://en.wikipedia.org/wiki/Death_of_Rebecca_Zahau" target="_blank">Leia
+                mais</a></li>
+
+        <li> Rachel Nickell <a href="https://en.wikipedia.org/wiki/Murder_of_Rachel_Nickell" target="_blank">Leia
+                mais</a></li>
+
+        <li> Reena Virk <a href="https://en.wikipedia.org/wiki/Murder_of_Reena_Virk" target="_blank">Leia
+                mais</a></li>
+
+        <li> Rita Gluzman <a href="https://en.wikipedia.org/wiki/Rita_Gluzman" target="_blank">Leia mais</a>
+        </li>
+
+
+
+
+    </main>
+
+    <section class="segundo">
+
+        <h3>Episódios recomendados</h3>
+
+        <h4 class="nome-caso"> Richard Chase</h4>
+
+        <iframe data-testid="embed-iframe" style="border-radius:12px"
+            src="https://open.spotify.com/embed/episode/64qX2UZEefPwVqXCFo4hMv/video?utm_source=generator&si=dbf87d6818a3488d"
+            width="100%" height="351" frameBorder="0" allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <h4 class="nome-caso"> Richard Speck
+        </h4>
+        <iframe data-testid="embed-iframe" style="border-radius:12px"
+            src="https://open.spotify.com/embed/episode/6sV0Z9piipQv46RfNDhmlT?utm_source=generator&theme=0&si=9e88f3e6beeb42b4"
+            width="100%" height="352" frameBorder="0" allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+    </section>
+
+
+
+</body>
+
+</html>

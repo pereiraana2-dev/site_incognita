@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="icone_N_transparente.ico" type="image/x-icon">
+    <title>INCÓGNITA.</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #17131F;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            font-family: "Rubik", sans-serif;
+        }
+
+        .titulo {
+            font-family: "Rubik", sans-serif;
+            color: #D9B7E8;
+            font-size: 60px;
+            margin: 10px;
+
+
+        }
+
+        .container {
+            margin: 10px;
+        }
+
+        .b {
+            font-size: 20px;
+            color: #292131;
+            background-color: #D9B7E8;
+            border: #D9B7E8 2px solid;
+            border-radius: 5px;
+            padding: 10px;
+        }
+
+        .primeiro ul {
+            padding-left: 10px;
+        }
+
+        .apertar a.active {
+            background-color: #D9B7E8;
+            color: #17131F;
+            border: 1px solid #D9B7E8;
+        }
+
+
+        .le {
+            margin: 10px;
+        }
+
+
+        .primeiro li {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+            border-bottom: 1px solid #17131F
+        }
+
+        .voltar {
+            font-size: 15px;
+            align-items: start;
+            margin: 10px;
+
+        }
+
+
+
+        a:hover {
+            cursor: pointer;
+            color: white;
+        }
+
+
+
+        .apertar a:hover {
+            background-color: #D9B7E8;
+            color: #17131F;
+        }
+
+
+        .apertar a {
+            color: #D9B7E8;
+            text-decoration: none;
+            padding: 10px;
+            border: 1px solid #292131;
+            border-radius: 6px;
+            font-family: "Rubik", sans-serif;
+
+        }
+
+        .apertar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        header a {
+            text-decoration: none;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+        }
+
+
+
+
+        .indice {
+            align-items: center;
+            margin: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+        }
+
+        .primeiro {
+            background-color: #292131;
+            border-radius: 20px;
+            padding: 30px;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+            gap: 30px;
+            margin: 10px;
+            margin-top: 25px;
+            font-size: large;
+
+
+        }
+
+        .segundo {
+            background-color: #292131;
+            border-radius: 20px;
+            padding: 30px;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+            margin: 10px;
+            margin-top: 25px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+
+
+
+        .nome-caso {
+            text-align: center;
+            color: #D9B7E8;
+            margin: 20px;
+            font-size: 18px;
+        }
+
+
+
+        .primeiro a {
+            color: #D9B7E8;
+        }
+
+        li {
+            margin-top: 10px
+        }
+
+
+
+        @media (max-width: 1032px) {
+
+            body {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                display: grid;
+                grid-template-columns: 1fr;
+            }
+
+            .indice {
+                margin: 20px;
+            }
+
+            .primeiro,
+            .segundo {
+                margin: 20px;
+            }
+
+            iframe {
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 750px) {
+
+            .titulo {
+                font-size: 40px;
+                text-align: center;
+            }
+
+            .primeiro {
+                padding: 20px;
+            }
+
+            .b {
+                font-size: 18px;
+            }
+
+            .indice {
+                margin: 10px;
+            }
+
+            .apertar {
+                gap: 6px;
+            }
+
+            .apertar a {
+                padding: 8px;
+            }
+
+            .segundo {
+                padding: 15px;
+                margin: 10px;
+            }
+
+
+
+            .primeiro li {
+                gap: 10px;
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+    </style>
+
+</head>
+
+
+<body>
+
+    <header id="inicio" class="container">
+        <nav class="voltar">
+            <a href="index.html">Voltar para a página inicial
+
+            </a>
+        </nav>
+        <nav class="voltar">
+            <a href="pod.html">Podcasts</a>
+        </nav>
+        <h1 class="titulo">INCÓGNITA.</h1>
+
+
+
+
+
+    </header>
+
+    <nav class="indice">
+        <h2>índice por nome</h2>
+
+        <div class="apertar">
+            <a href="a.html">A</a>
+            <a href="b.html">B</a>
+            <a href="c.html">C</a>
+            <a href="d.html">D</a>
+            <a href="e.html">E</a>
+            <a href="f.html">F</a>
+            <a href="g.html">G</a>
+            <a href="h.html">H</a>
+            <a href="i.html">I</a>
+            <a href="j.html">J</a>
+            <a href="k.html">K</a>
+            <a href="l.html">L</a>
+            <a href="m.html">M</a>
+            <a href="n.html">N</a>
+            <a class="active" href="o.html">O</a>
+            <a href="p.html">P</a>
+            <a href="q.html">Q</a>
+            <a href="r.html">R</a>
+            <a href="s.html">S</a>
+            <a href="t.html">T</a>
+            <a href="u.html">U</a>
+            <a href="v.html">V</a>
+            <a href="w.html">W</a>
+            <a href="x.html">X</a>
+            <a href="y.html">Y</a>
+            <a href="z.html">Z</a>
+        </div>
+
+    </nav>
+
+    <main class="primeiro">
+        <div class="letra">
+            <h2 class="b">Casos com a letra "O"</h2>
+            <p class="le">Arquivos criminais registrados iniciados com a letra O</p>
+
+        </div>
+
+
+
+
+
+
+
+        <ul>
+            <li> O.J. Simpson <a href="https://en.wikipedia.org/wiki/O._J._Simpson_murder_case"
+                    target="_blank">Leia mais</a></li>
+
+            <li> Oscar Pistorius <a href="https://en.wikipedia.org/wiki/Oscar_Pistorius" target="_blank">Leia
+                    mais</a></li>
+
+            <li> Olga Hepnarová <a href="https://en.wikipedia.org/wiki/Olga_Hepnarov%C3%A1" target="_blank">Leia
+                    mais</a></li>
+
+            <li> Olof Palme <a href="https://en.wikipedia.org/wiki/Assassination_of_Olof_Palme"
+                    target="_blank">Leia mais</a></li>
+
+            <li>Osage <a href="https://en.wikipedia.org/wiki/Osage_Indian_murders" target="_blank">Leia mais</a>
+            </li>
+
+            <li> Onoprienko <a href="https://en.wikipedia.org/wiki/Anatoly_Onoprienko" target="_blank">Leia
+                    mais</a></li>
+
+
+
+            <li>Otto Warmbier <a href="https://en.wikipedia.org/wiki/Otto_Warmbier" target="_blank">Leia
+                    mais</a></li>
+
+
+
+            <li> Orville Lynn Majors <a href="https://en.wikipedia.org/wiki/Orville_Lynn_Majors"
+                    target="_blank">Leia mais</a></li>
+
+            <li> Omar Mateen <a href="https://en.wikipedia.org/wiki/Omar_Mateen" target="_blank">Leia mais</a>
+            </li>
+
+            <li> Orlando Letelier <a href="https://en.wikipedia.org/wiki/Orlando_Letelier" target="_blank">Leia
+                    mais</a></li>
+
+            <li> Osamu Maruoka <a href="https://en.wikipedia.org/wiki/Osamu_Maruoka" target="_blank">Leia
+                    mais</a></li>
+
+            <li>Owen Conflenti <a href="https://en.wikipedia.org/wiki/Owen_Conflenti" target="_blank">Leia
+                    mais</a></li>
+
+            <li>Olga Romanova <a href="https://en.wikipedia.org/wiki/Olga_Romanova" target="_blank">Leia
+                    mais</a></li>
+
+            <li> Opal Whiteley <a href="https://en.wikipedia.org/wiki/Opal_Whiteley" target="_blank">Leia
+                    mais</a></li>
+
+            <li> Oscar Ray Bolin <a href="https://en.wikipedia.org/wiki/Oscar_Ray_Bolin" target="_blank">Leia
+                    mais</a></li>
+
+            <li> Otto Sanhuber <a href="https://en.wikipedia.org/wiki/Otto_Sanhuber" target="_blank">Leia
+                    mais</a></li>
+
+            <li> Osvaldo Pugliese <a href="https://en.wikipedia.org/wiki/Osvaldo_Pugliese" target="_blank">Leia
+                    mais</a></li>
+
+            <li>Ota Benga <a href="https://en.wikipedia.org/wiki/Ota_Benga" target="_blank">Leia mais</a></li>
+        </ul>
+
+
+
+
+
+    </main>
+
+    <section class="segundo">
+
+        <h3>Episódios recomendados</h3>
+
+        <h4 class="nome-caso">Caso de O.J. Simpson
+        </h4>
+
+        <iframe data-testid="embed-iframe" style="border-radius:12px"
+            src="https://open.spotify.com/embed/episode/6N7YWzXV5054a8TTSmIpTw?utm_source=generator&theme=0&si=75d3ca7ef6a34429"
+            width="100%" height="352" frameBorder="0" allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <h4 class="nome-caso"> Oscar Pistorius</h4>
+        <iframe data-testid="embed-iframe" style="border-radius:12px"
+            src="https://open.spotify.com/embed/episode/22VlTG68vELMYCM0JMQQDe/video?utm_source=generator&si=35656f43a03240a4"
+            width="624" height="351" frameBorder="0" allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+    </section>
+
+
+
+</body>
+
+</html>

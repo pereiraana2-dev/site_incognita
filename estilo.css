@@ -1,0 +1,254 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #17131F;
+    color: #D9B7E8;
+}
+
+.container {
+    margin: 10px;
+}
+
+header {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    border: #292131 solid 2px;
+    background-color: #292131;
+    border-radius: 10px;
+    align-items: center;
+}
+
+.titulo {
+    color: #D9B7E8;
+    font-size: 40px;
+    margin: 10px;
+    font-family: "Rubik", sans-serif;
+
+
+}
+
+.navegacao a {
+    text-decoration: none;
+    font-size: 16px;
+    color: #D9B7E8;
+    font-family: "Rubik", sans-serif;
+    margin: 10px;
+
+
+
+}
+
+.link {
+    color: #D9B7E8;
+    font-size: 14px;
+    font-family: "Rubik", sans-serif;
+
+
+}
+
+
+
+.navegacao a:hover {
+    color: #FFFFFF;
+
+}
+
+
+
+.tituloindice {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Rubik", sans-serif;
+
+}
+
+
+
+.apertar {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.apertar a {
+    color: #D9B7E8;
+    text-decoration: none;
+    padding: 10px;
+    border: 1px solid #292131;
+    border-radius: 6px;
+    font-family: "Rubik", sans-serif;
+
+}
+
+.apertar a:hover {
+    background-color: #D9B7E8;
+    color: #17131F;
+}
+
+.primeiro {
+    background-color: #292131;
+    border-radius: 20px;
+    padding: 30px;
+    margin: 25px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.primeiro h2 {
+    font-family: "Rubik", sans-serif;
+    font-size: 32px;
+}
+
+.primeiro p {
+    font-family: "Rubik", sans-serif;
+
+}
+
+.primeiro img {
+    border-radius: 12px;
+}
+
+.secaoepisodios {
+    margin: 10px;
+}
+
+.subtitulo {
+    font-family: "Rubik", sans-serif;
+    font-size: 32px;
+    margin-bottom: 24px;
+}
+
+.gradeepisodios,
+.gradeepisodios2 {
+    gap: 24px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+}
+
+.gradeepisodios iframe {
+    width: 100%;
+}
+
+.arquivos {
+    margin: 10px;
+}
+
+.arquivos h2 {
+    font-family: "Rubik", sans-serif;
+    font-size: 32px;
+    margin-bottom: 24px;
+}
+
+
+.card {
+    background-color: #292131;
+    border-radius: 20px;
+    padding: 28px;
+    gap: 16px;
+    color: #D9B7E8;
+}
+
+.card:hover {
+    border-color: #D9B7E8;
+    border: 1px solid #D9B7E8
+}
+
+.card h3 {
+    font-family: "Rubik", sans-serif;
+    font-size: 24px;
+}
+
+.card p {
+    font-size: 15px;
+    font-family: "Rubik", sans-serif;
+
+}
+
+.card a {
+    text-decoration: none;
+    color: #D9B7E8;
+    font-family: "Rubik", sans-serif;
+
+}
+
+.card a:hover {
+    color: #FFFFFF;
+}
+
+@media(max-width:1032px) {
+    .gradeepisodios {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .gradeepisodios2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    header {
+        display: grid;
+        align-items: center;
+        grid-template-columns: 1fr 1fr;
+
+    }
+
+    .primeiro {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+
+    }
+
+    .primeiro img {
+        width: 100%;
+    }
+
+
+
+
+}
+
+@media(max-width:768px) {
+    .gradeepisodios {
+        display: grid;
+        grid-template-columns: 1fr ;
+    }
+
+    .gradeepisodios2 {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        display: grid;
+        grid-template-columns: 1fr;
+
+    }
+
+    .primeiro {
+
+        display: grid;
+        grid-template-columns: 1fr;
+
+
+    }
+
+    .apertar {
+        display: grid;
+        grid-template-columns: 3fr 3fr 3fr 3fr;
+        margin:10px
+    }
+
+
+}

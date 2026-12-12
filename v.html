@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="icone_N_transparente.ico" type="image/x-icon">
+    <title>INCÓGNITA.</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #17131F;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            font-family: "Rubik", sans-serif;
+        }
+
+        .titulo {
+            font-family: "Rubik", sans-serif;
+            color: #D9B7E8;
+            font-size: 60px;
+            margin: 10px;
+
+
+        }
+
+        .container {
+            margin: 10px;
+        }
+
+        .b {
+            font-size: 20px;
+            color: #292131;
+            background-color: #D9B7E8;
+            border: #D9B7E8 2px solid;
+            border-radius: 5px;
+            padding: 10px;
+        }
+
+        .primeiro ul {
+            padding-left: 10px;
+        }
+
+
+        .le {
+            margin: 10px;
+        }
+
+
+        .primeiro li {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+            border-bottom: 1px solid #17131F
+        }
+
+        .voltar {
+            font-size: 15px;
+            align-items: start;
+            margin: 10px;
+
+        }
+
+        .apertar a.active {
+            background-color: #D9B7E8;
+            color: #17131F;
+            border: 1px solid #D9B7E8;
+        }
+
+
+
+        a:hover {
+            cursor: pointer;
+            color: white;
+        }
+
+
+
+        .apertar a:hover {
+            background-color: #D9B7E8;
+            color: #17131F;
+        }
+
+
+        .apertar a {
+            color: #D9B7E8;
+            text-decoration: none;
+            padding: 10px;
+            border: 1px solid #292131;
+            border-radius: 6px;
+            font-family: "Rubik", sans-serif;
+
+        }
+
+        .apertar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        header a {
+            text-decoration: none;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+        }
+
+
+
+
+        .indice {
+            align-items: center;
+            margin: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+        }
+
+        .primeiro {
+            background-color: #292131;
+            border-radius: 20px;
+            padding: 30px;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+            gap: 30px;
+            margin: 10px;
+            margin-top: 25px;
+            font-size: large;
+
+
+        }
+
+        .segundo {
+            background-color: #292131;
+            border-radius: 20px;
+            padding: 30px;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+            margin: 10px;
+            margin-top: 25px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+
+
+
+        .nome-caso {
+            text-align: center;
+            color: #D9B7E8;
+            margin: 20px;
+            font-size: 18px;
+        }
+
+
+
+        .primeiro a {
+            color: #D9B7E8;
+        }
+
+        li {
+            margin-top: 10px
+        }
+
+
+        @media (max-width: 1032px) {
+
+            body {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                display: grid;
+                grid-template-columns: 1fr;
+            }
+
+            .indice {
+                margin: 20px;
+            }
+
+            .primeiro,
+            .segundo {
+                margin: 20px;
+            }
+
+            iframe {
+                max-width: 100%;
+            }
+        }
+        @media (max-width: 750px) {
+
+            .titulo {
+                font-size: 40px;
+                text-align: center;
+            }
+
+            .primeiro {
+                padding: 20px;
+            }
+
+            .b {
+                font-size: 18px;
+            }
+
+            .indice {
+                margin: 10px;
+            }
+
+            .apertar {
+                gap: 6px;
+            }
+
+            .apertar a {
+                padding: 8px;
+            }
+
+            .segundo {
+                padding: 15px;
+                margin: 10px;
+            }
+
+         
+
+            .primeiro li {
+                gap: 10px;
+                display:grid;
+                grid-template-columns:1fr 1fr;
+            }
+        }
+    </style>
+
+</head>
+
+
+<body>
+
+    <header id="inicio" class="container">
+        <nav class="voltar">
+            <a href="index.html">Voltar para a página inicial
+
+            </a>
+        </nav>
+        <nav class="voltar">
+            <a href="pod.html">Podcasts</a>
+        </nav>
+        <h1 class="titulo">INCÓGNITA.</h1>
+
+
+
+
+
+    </header>
+
+    <nav class="indice">
+        <h2>índice por nome</h2>
+
+        <div class="apertar">
+            <a href="a.html">A</a>
+            <a href="b.html">B</a>
+            <a href="c.html">C</a>
+            <a href="d.html">D</a>
+            <a href="e.html">E</a>
+            <a href="f.html">F</a>
+            <a href="g.html">G</a>
+            <a href="h.html">H</a>
+            <a href="i.html">I</a>
+            <a href="j.html">J</a>
+            <a href="k.html">K</a>
+            <a href="l.html">L</a>
+            <a href="m.html">M</a>
+            <a href="n.html">N</a>
+            <a href="o.html">O</a>
+            <a href="p.html">P</a>
+            <a href="q.html">Q</a>
+            <a href="r.html">R</a>
+            <a href="s.html">S</a>
+            <a href="t.html">T</a>
+            <a href="u.html">U</a>
+            <a class="active" href="v.html">V</a>
+            <a href="w.html">W</a>
+            <a href="x.html">X</a>
+            <a href="y.html">Y</a>
+            <a href="z.html">Z</a>
+        </div>
+
+    </nav>
+
+    <main class="primeiro">
+        <div class="letra">
+            <h2 class="b">Casos com a letra "V"</h2>
+            <p class="le">Arquivos criminais registrados iniciados com a letra V</p>
+
+        </div>
+
+
+
+
+
+
+
+
+        <ul>
+            <li>Václav Mrázek <a href="https://en.wikipedia.org/wiki/V%C3%A1clav_Mr%C3%A1zek" target="_blank">Leia
+                    mais</a></li>
+            <li>Valery Asratyan <a href="https://en.wikipedia.org/wiki/Valery_Asratyan" target="_blank">Leia mais</a>
+            </li>
+            <li>Valery Fabrikant <a href="https://en.wikipedia.org/wiki/Valery_Fabrikant" target="_blank">Leia mais</a>
+            </li>
+            <li>Valery Kopytov <a href="https://en.wikipedia.org/wiki/Valery_Kopytov" target="_blank">Leia mais</a></li>
+            <li>Vasili Komaroff <a href="https://en.wikipedia.org/wiki/Vasili_Komaroff" target="_blank">Leia mais</a>
+            </li>
+            <li>Vasiliy Kulik <a href="https://en.wikipedia.org/wiki/Vasiliy_Kulik" target="_blank">Leia mais</a></li>
+            <li>Velaphi Ndlangamandla <a href="https://en.wikipedia.org/wiki/Velaphi_Ndlangamandla" target="_blank">Leia
+                    mais</a></li>
+            <li>Velma Barfield <a href="https://en.wikipedia.org/wiki/Velma_Barfield" target="_blank">Leia mais</a></li>
+            <li>Vera Renczi <a href="https://en.wikipedia.org/wiki/Vera_Renczi" target="_blank">Leia mais</a></li>
+            <li>Vernon Lee Clark <a href="https://en.wikipedia.org/wiki/Vernon_Lee_Clark" target="_blank">Leia mais</a>
+            </li>
+            <li>Vickie Dawn Jackson <a href="https://en.wikipedia.org/wiki/Vickie_Dawn_Jackson" target="_blank">Leia
+                    mais</a></li>
+            <li>Vincent Johnson <a href="https://en.wikipedia.org/wiki/Vincent_Johnson" target="_blank">Leia mais</a>
+            </li>
+            <li>Victor Feguer <a href="https://en.wikipedia.org/wiki/Victor_Harry_Feguer" target="_blank">Leia mais</a>
+            </li>
+            <li>Vladimir Mukhankin <a href="https://en.wikipedia.org/wiki/Vladimir_Mukhankin" target="_blank">Leia
+                    mais</a></li>
+            <li>Vladimir Retunsky <a href="https://en.wikipedia.org/wiki/Vladimir_Retunsky" target="_blank">Leia
+                    mais</a></li>
+            <li>Vinko Pintarić <a href="https://en.wikipedia.org/wiki/Vinko_Pintari%C4%87" target="_blank">Leia mais</a>
+            </li>
+            <li>Volker Eckert <a href="https://en.wikipedia.org/wiki/Volker_Eckert" target="_blank">Leia mais</a></li>
+            <li>Volkert van der Graaf <a href="https://en.wikipedia.org/wiki/Volkert_van_der_Graaf" target="_blank">Leia
+                    mais</a></li>
+            <li>Varg Vikernes <a href="https://en.wikipedia.org/wiki/Varg_Vikernes" target="_blank">Leia mais</a></li>
+            <li>Vladislav Roslyakov <a href="https://en.wikipedia.org/wiki/Vladislav_Roslyakov" target="_blank">Leia
+                    mais</a></li>
+        </ul>
+
+    </main>
+
+    <section class="segundo">
+
+        <h3>Episódios recomendados</h3>
+
+        <h4 class="nome-caso">Velma Barfield
+        </h4>
+
+        <iframe style="border-radius:12px" src="https://spotify.com" width="100%" height="152" frameBorder="0"
+            allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy"></iframe>
+        <h4 class="nome-caso"> Varg Vikernes
+        </h4>
+        <iframe data-testid="embed-iframe" style="border-radius:12px"
+            src="https://open.spotify.com/embed/episode/4GwjWmMmO7PN6o8I9JXQFQ?utm_source=generator&theme=0&si=d8a669fb01674264"
+            width="100%" height="352" frameBorder="0" allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+    </section>
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="icone_N_transparente.ico" type="image/x-icon">
+    <title>INCÓGNITA.</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #17131F;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            font-family: "Rubik", sans-serif;
+        }
+
+        .titulo {
+            font-family: "Rubik", sans-serif;
+            color: #D9B7E8;
+            font-size: 60px;
+            margin: 10px;
+
+
+        }
+
+        .container {
+            margin: 10px;
+        }
+
+        .b {
+            font-size: 20px;
+            color: #292131;
+            background-color: #D9B7E8;
+            border: #D9B7E8 2px solid;
+            border-radius: 5px;
+            padding: 10px;
+        }
+
+        .primeiro ul {
+            padding-left: 10px;
+        }
+
+
+        .le {
+            margin: 10px;
+        }
+
+        .apertar a.active {
+            background-color: #D9B7E8;
+            color: #17131F;
+            border: 1px solid #D9B7E8;
+        }
+
+        .primeiro li {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+            border-bottom: 1px solid #17131F
+        }
+
+        .voltar {
+            font-size: 15px;
+            align-items: start;
+            margin: 10px;
+
+        }
+
+
+
+        a:hover {
+            cursor: pointer;
+            color: white;
+        }
+
+
+
+        .apertar a:hover {
+            background-color: #D9B7E8;
+            color: #17131F;
+        }
+
+
+        .apertar a {
+            color: #D9B7E8;
+            text-decoration: none;
+            padding: 10px;
+            border: 1px solid #292131;
+            border-radius: 6px;
+            font-family: "Rubik", sans-serif;
+
+        }
+
+        .apertar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        header a {
+            text-decoration: none;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+        }
+
+
+
+
+        .indice {
+            align-items: center;
+            margin: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+        }
+
+        .primeiro {
+            background-color: #292131;
+            border-radius: 20px;
+            padding: 30px;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+            gap: 30px;
+            margin: 10px;
+            margin-top: 25px;
+            font-size: large;
+
+
+        }
+
+        .segundo {
+            background-color: #292131;
+            border-radius: 20px;
+            padding: 30px;
+            color: #D9B7E8;
+            font-family: "Rubik", sans-serif;
+            margin: 10px;
+            margin-top: 25px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+
+
+
+        .nome-caso {
+            text-align: center;
+            color: #D9B7E8;
+            margin: 20px;
+            font-size: 18px;
+        }
+
+
+
+        .primeiro a {
+            color: #D9B7E8;
+        }
+
+        li {
+            margin-top: 10px
+        }
+
+
+
+        @media (max-width: 1032px) {
+
+            body {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                display: grid;
+                grid-template-columns: 1fr;
+            }
+
+            .indice {
+                margin: 20px;
+            }
+
+            .primeiro,
+            .segundo {
+                margin: 20px;
+            }
+
+            iframe {
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 750px) {
+
+            .titulo {
+                font-size: 40px;
+                text-align: center;
+            }
+
+            .primeiro {
+                padding: 20px;
+            }
+
+            .b {
+                font-size: 18px;
+            }
+
+            .indice {
+                margin: 10px;
+            }
+
+            .apertar {
+                gap: 6px;
+            }
+
+            .apertar a {
+                padding: 8px;
+            }
+
+            .segundo {
+                padding: 15px;
+                margin: 10px;
+            }
+
+
+
+            .primeiro li {
+                gap: 10px;
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+    </style>
+</head>
+
+<header id="inicio" class="container">
+    <nav class="voltar">
+        <a href="index.html">Voltar para a página inicial</a>
+    </nav>
+    <nav class="voltar">
+        <a href="pod.html">Podcasts</a>
+    </nav>
+    <h1 class="titulo">INCÓGNITA.</h1>
+
+
+
+
+</header>
+
+<body>
+
+
+
+
+    <nav class="indice">
+        <h2>índice por nome</h2>
+
+        <div class="apertar">
+            <a class="active" href="a.html">A</a>
+            <a href="b.html">B</a>
+            <a href="c.html">C</a>
+            <a href="d.html">D</a>
+            <a href="e.html">E</a>
+            <a href="f.html">F</a>
+            <a href="g.html">G</a>
+            <a href="h.html">H</a>
+            <a href="i.html">I</a>
+            <a href="j.html">J</a>
+            <a href="k.html">K</a>
+            <a href="l.html">L</a>
+            <a href="m.html">M</a>
+            <a href="n.html">N</a>
+            <a href="o.html">O</a>
+            <a href="p.html">P</a>
+            <a href="q.html">Q</a>
+            <a href="r.html">R</a>
+            <a href="s.html">S</a>
+            <a href="t.html">T</a>
+            <a href="u.html">U</a>
+            <a href="v.html">V</a>
+            <a href="w.html">W</a>
+            <a href="x.html">X</a>
+            <a href="y.html">Y</a>
+            <a href="z.html">Z</a>
+        </div>
+
+    </nav>
+
+    <main class="primeiro">
+
+        <div class="letra">
+            <h2 class="b">Casos com a letra "A"</h2>
+            <p class="le"> Arquivos criminais registrados iniciados com a letra A</p>
+        </div>
+        <ul>
+            <li>
+                Caso Aída Curi
+                <a href="https://www.jacobsconsultoria.com.br/post/o-caso-a%C3%ADda-curi-e-o-direito-ao-esquecimento"
+                    target="_blank">Leia a história</a>
+            </li>
+
+            <li>
+                Caso Ângela Diniz
+                <a href="https://memoriaglobo.globo.com/jornalismo/coberturas/assassinato-de-angela-diniz/noticia/assassinato-de-angela-diniz.ghtml"
+                    target="_blank">Leia a história</a>
+            </li>
+
+            <li>
+                Caso Araceli
+                <a href="https://www.agazeta.com.br/es/cotidiano/caso-araceli-um-crime-sem-castigo-0523"
+                    target="_blank">Leia a história</a>
+            </li>
+
+            <li>
+                Caso Ana Lídia Braga
+                <a href="https://pt.wikipedia.org/wiki/Caso_Ana_L%C3%ADdia" target="_blank">Leia a história</a>
+            </li>
+
+            <li>
+                Caso Aurore Gagnon
+                <a href="https://www.biographi.ca/en/bio/7382" target="_blank">Leia a história</a>
+            </li>
+
+
+
+            <li>
+                Amityville Murders
+                <a href="https://en.wikipedia.org/wiki/Amityville_murders" target="_blank">Leia a história</a>
+            </li>
+
+            <li>
+                Austin Yogurt Shop Murders
+                <a href="https://en.wikipedia.org/wiki/The_Yogurt_Shop_Murders" target="_blank">Leia a história</a>
+            </li>
+
+
+
+            <li>
+                Caso Anita Cobby
+                <a href="https://en.wikipedia.org/wiki/Murder_of_Anita_Cobby" target="_blank">Leia a história</a>
+            </li>
+
+            <li>
+                Caso Alexandra Zapp
+                <a href="https://en.wikipedia.org/wiki/Murder_of_Alexandra_Zapp" target="_blank">Leia a história</a>
+            </li>
+
+            <li>
+                Caso Aarushi Talwar e Hemraj
+                <a href="https://indianexpress.com/article/what-is/what-is-the-aarushi-talwar-murder-case-allahabad-high-court-hemraj-rajesh-talwar-nupur-talwar-4886203/"
+                    target="_blank">Leia a história</a>
+            </li>
+
+            <li>
+                Caso Annie Le
+                <a href="https://expresso.pt/actualidade/america-chocada-com-assassinato-de-estudante-na-universidade-de-yale=f535629"
+                    target="_blank">Leia a história</a>
+            </li>
+
+            <li>
+                Caso Arlis Perry
+                <a href="https://news.stanford.edu/stories/2018/06/break-cold-case" target="_blank">Leia a
+                    história</a>
+            </li>
+
+            <li>
+                Caso Anthony Sowell
+                <a href="https://noticias.uol.com.br/internacional/ultimas-noticias/2021/02/09/serial-killer-do-corredor-da-morte-morre-de-doenca-terminal-nos-eua.htm"
+                    target="_blank">Leia
+                    a
+                    história</a>
+            </li>
+
+            <li>
+                Caso Angelo Buono
+                <a href="https://en.wikipedia.org/wiki/Angelo_Buono_Jr." target="_blank">Leia a história</a>
+            </li>
+
+            <li>
+                Caso Albert Fish
+                <a href="https://super.abril.com.br/mundo-estranho/albert-fish-o-idoso-que-mutilava-matava-e-comia-criancas/"
+                    target="_blank">Leia a história</a>
+            </li>
+
+            <li>
+                Caso Albert Anastasia
+                <a href="https://themobmuseum.org/notable_names/albert-anastasia/" target="_blank">Leia a
+                    história</a>
+            </li>
+
+            <li>
+                Caso A6 Murder
+                <a href="https://www.history.co.uk/articles/was-the-a6-murderer-innocent-or-guilty" target="_blank">Leia
+                    a história</a>
+            </li>
+
+            <li>
+                Caso Aileen Wuornos
+                <a href="https://www.biography.com/crime/aileen-wuornos" target="_blank">Leia a história</a>
+            </li>
+        </ul>
+
+
+
+
+    </main>
+
+    <section class="segundo">
+
+        <h3>Episódio recomendado</h3>
+
+        <h4 class="nome-caso">Caso Araceli</h4>
+
+        <iframe data-testid="embed-iframe" style="border-radius:12px"
+            src="https://open.spotify.com/embed/episode/1yxHrnc7IxYLnACQAv9Y5j/video?utm_source=generator&si=db0ea2cd51204dba"
+            width="624" height="351" frameBorder="0" allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+        <h4 class="nome-caso">
+            Assassinato na loja de iorgute
+        </h4>
+
+        <iframe data-testid="embed-iframe" style="border-radius:12px"
+            src="https://open.spotify.com/embed/episode/6XZ58CTwHKANfIZRCWHQoO/video?utm_source=generator&si=5511df34e57043ad"
+            width="624" height="351" frameBorder="0" allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </section>
+
+
+
+</body>
+
+</html>

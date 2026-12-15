@@ -209,8 +209,16 @@ header {
         text-align: center;
     }
 
+    .navegacao {
+        margin-bottom: 15px;
+    }
+
     .primeiro {
         grid-template-columns: 1fr;
+    }
+
+    .primeiro img {
+        width: 100%;
     }
 
     .gradeepisodios,
@@ -221,7 +229,21 @@ header {
     .apertar {
         display: grid;
         grid-template-columns: 1fr 1fr 1fr 1fr;
+        gap: 8px;
         margin: 10px;
+    }
+
+    .apertar a {
+        text-align: center;
+    }
+
+    .titulo {
+        font-size: 32px;
+    }
+
+    .subtitulo,
+    .arquivos h2 {
+        font-size: 26px;
     }
 
 }

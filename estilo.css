@@ -218,127 +218,41 @@ header {
 
 }
 
-@media (max-width: 768px) {
+@media(max-width:768px) {
+    .gradeepisodios {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .gradeepisodios2 {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
 
     header {
+        display: grid;
         grid-template-columns: 1fr;
-        text-align: center;
-        padding: 10px;
-    }
 
-    .titulo {
-        font-size: 32px;
-    }
-
-
-
-    .primeiro img {
-        width: 100%;
-        height: auto;
-    }
-
-    .navegacao {
-        display: flex;
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 8px;
-    }
-
-    .navegacao a {
-        margin: 5px;
     }
 
     .primeiro {
-    grid-template-columns: 1fr;
-    padding: 20px;
-    margin: 20px 10px;
-}
 
-    .primeiro h2 {
-        font-size: 26px;
-    }
+        display: grid;
+        grid-template-columns: 1fr;
 
-    .primeiro img {
-        width: 100%;
-    }
 
-    .gradeepisodios,
-    .gradeepisodios2 {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 20px;
-    }
-
-    .gradeepisodios article,
-    .gradeepisodios2 article {
-        min-width: 0;
-    }
-
-    .gradeepisodios iframe {
-        width: 100%;
-    }
-
-    .subtitulo,
-    .arquivos h2 {
-        font-size: 27px;
-    }
-
-    .card {
-        padding: 20px;
-    }
-
-    .card h3 {
-        font-size: 21px;
     }
 
     .apertar {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-        gap: 6px;
-        margin: 10px;
+        display: grid;
+        grid-template-columns: 3fr 3fr 3fr 3fr;
+        margin:10px
     }
 
-    .apertar a {
-        padding: 8px 4px;
-        text-align: center;
-    }
 
-    .rodape {
-        padding: 16px 10px;
-        overflow-wrap: break-word;
-    }
 }
 
 
-@media (max-width: 400px) {
-
-    .titulo {
-        font-size: 27px;
-    }
-
-    .primeiro {
-        padding: 15px;
-    }
-
-    .primeiro h2 {
-        font-size: 23px;
-    }
-
-    .card {
-        padding: 16px;
-    }
-
-    .card h3 {
-        font-size: 19px;
-    }
-
-    .apertar {
-        gap: 4px;
-    }
-
-    .apertar a {
-        padding: 7px 2px;
-        font-size: 14px;
-    }
-}
 
 
     .rodape {

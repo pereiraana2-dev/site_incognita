@@ -1,16 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
 
-* {
-    box-sizing: border-box;
-}
-
-
-img,
-iframe {
-    max-width: 100%;
-}
-
-
 
 html {
     scroll-behavior: smooth;
@@ -19,7 +8,6 @@ html {
 body {
     background-color: #17131F;
     color: #D9B7E8;
-    margin:0;
 }
 
 .container {

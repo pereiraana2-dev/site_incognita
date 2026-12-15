@@ -184,74 +184,47 @@ header {
     color: #FFFFFF;
 }
 
-@media(max-width:1032px) {
-    .gradeepisodios {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-    }
-
-    .gradeepisodios2 {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-    }
+@media (max-width: 1032px) {
 
     header {
-        display: grid;
-        align-items: center;
         grid-template-columns: 1fr 1fr;
-
     }
 
     .primeiro {
         display: grid;
         grid-template-columns: 1fr 1fr;
         gap: 20px;
-
     }
 
     .primeiro img {
         width: 100%;
     }
 
-
-
-
 }
 
-@media(max-width:768px) {
-    .gradeepisodios {
-        display: grid;
-        grid-template-columns: 1fr;
-    }
-
-    .gradeepisodios2 {
-        display: grid;
-        grid-template-columns: 1fr;
-    }
+@media (max-width: 768px) {
 
     header {
-        display: grid;
         grid-template-columns: 1fr;
-
+        text-align: center;
     }
 
     .primeiro {
-
-        display: grid;
         grid-template-columns: 1fr;
+    }
 
-
+    .gradeepisodios,
+    .gradeepisodios2 {
+        grid-template-columns: 1fr;
     }
 
     .apertar {
         display: grid;
-        grid-template-columns: 3fr 3fr 3fr 3fr;
-        margin:10px;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        margin: 10px;
     }
 
-
 }
-
 
 
 

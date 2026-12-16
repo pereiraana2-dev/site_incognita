@@ -184,7 +184,7 @@ header {
     color: #FFFFFF;
 }
 
-@media (max-width: 1032px) {
+@media (max-width: 900px) {
 
     header {
         display:grid;
